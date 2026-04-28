@@ -1,0 +1,8 @@
+{
+  "name": "ASCII Face Mirror",
+  "description": "Turn your face into real-time ASCII art using your camera.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
